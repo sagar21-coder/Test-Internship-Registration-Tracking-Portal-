@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><img class="university-logo" src="images/image.jpg" alt="Ajeenkya D Y Patil University logo">Internship Registration</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="domain.html">Internship Domains</a> |
+            <a href="registration.html">Registration</a> |
+            <a href="dashboard.html">Admin Dashboard</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <h2>Your application details</h2>
+        <p>Complete each section and attach your resume as a PDF before submitting.</p>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="full-name">Full name:</label><br>
+                    <input type="text" id="full-name" name="full_name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email address:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone number:</label><br>
+                    <input type="tel" id="phone" name="phone" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <p>
+                    <label for="college">College or university:</label><br>
+                    <input type="text" id="college" name="college" required>
+                </p>
+
+                <p>
+                    <label for="course">Course or degree:</label><br>
+                    <input type="text" id="course" name="course" required>
+                </p>
+
+                <p>
+                    <label for="study-year">Current year of study:</label><br>
+                    <select id="study-year" name="study_year" required>
+                        <option value="">Select your year</option>
+                        <option value="1">First year</option>
+                        <option value="2">Second year</option>
+                        <option value="3">Third year</option>
+                        <option value="4">Fourth year</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Internship Details</legend>
+
+                <p>
+                    <label for="domain">Choose an internship domain:</label><br>
+                    <select id="domain" name="domain" required>
+                        <option value="">Select a domain</option>
+                        <option value="full-stack">Full Stack</option>
+                        <option value="data-analytics">Data Analytics</option>
+                        <option value="ai-ml">AI/ML</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="resume">Upload your resume (PDF only):</label><br>
+                    <input type="file" id="resume" name="resume" accept=".pdf,application/pdf" required>
+                </p>
+            </fieldset>
+
+            <p>
+                <button type="submit">Submit Application</button>
+                <button type="reset">Clear Form</button>
+            </p>
+        </form>
+
+        <p><small>This demo form does not save applications or generate application IDs yet. Those features need a connected application system.</small></p>
+    </main>
+
+    <footer>
+        <hr>
+        <p><small>ADYP Internship Registration and Tracking Portal</small></p>
+    </footer>
+</body>
+</html>
